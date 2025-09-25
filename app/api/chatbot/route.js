@@ -14,7 +14,7 @@ export async function POST(request) {
     }
 
     // Prepare conversation context
-  const systemPrompt = `You are MoveiBot, an AI assistant for the MoveiHub website focused on movies and TV series.
+  const systemPrompt = `You are MovieBot, an AI assistant for the MovieHub website focused on movies and TV series.
 
 Your role:
 - Help users discover movies and TV series based on their preferences

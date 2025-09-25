@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Hero from '@/components/Hero';
 import CarouselSlider from '@/components/CarouselSlider';
 import MovieCard from '@/components/MovieCard';
-import { getTrendingMovies, getPopularMovies, getTopRatedMovies, getUpcomingMovies } from '@/lib/tmdb';
+import { getTrendingMovies, getPopularMovies, getTopRatedMovies, getUpcomingMovies } from '../lib/tmdb';
 
 export default function Home() {
   const [trendingMovies, setTrendingMovies] = useState([]);

@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { Star, Play } from 'lucide-react';
-import { getImageUrl } from '@/lib/tmdb';
+import { getImageUrl } from '../lib/tmdb';
 
 const MovieCard = ({ movie }) => {
   const {

@@ -1,7 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
-import MoveiBot from "@/components/MoveiBot";
+import Navbar from "../components/Navbar";
+import MoveiBot from "../components/MovieBot";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "MoveiHub - Stream Your Favorite Movies & TV Shows",
-  description: "Discover and stream the latest movies and TV shows. Watch trailers, read reviews, and find your next favorite entertainment on MoveiHub.",
+  title: "MovieHub - Stream Your Favorite Movies & TV Shows",
+  description: "Discover and stream the latest movies and TV shows. Watch trailers, read reviews, and find your next favorite entertainment on MovieHub.",
   keywords: "movies, tv shows, streaming, entertainment, trailers, reviews",
-  authors: [{ name: "MoveiHub Team" }],
+  authors: [{ name: "MovieHub Team" }],
   openGraph: {
-    title: "MoveiHub - Stream Your Favorite Movies & TV Shows",
-    description: "Discover and stream the latest movies and TV shows on MoveiHub.",
+    title: "MovieHub - Stream Your Favorite Movies & TV Shows",
+    description: "Discover and stream the latest movies and TV shows on MovieHub.",
     type: "website",
     locale: "en_US",
   },

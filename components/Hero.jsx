@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { getTrendingMovies } from '@/lib/tmdb';
+import { getTrendingMovies } from '../lib/tmdb';
 import { PlayCircle } from 'lucide-react';
 
 const Hero = () => {
